@@ -1,0 +1,10 @@
+torch
+pandas
+numpy
+sacrebleu
+rouge-score
+kagglehub
+sentencepiece
+gradio==5.49.1
+matplotlib
+seaborn
